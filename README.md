@@ -62,17 +62,10 @@ Test it with:
 bin/sqinn test
 ```
 
-<<<<<<< HEAD
-See also <https://github.com/cvilsmeier/sqinn/actions> for build actions for
-Linux, Windows and MacOS.
-=======
 See also <https://github.com/cvilsmeier/sqinn/actions>
 for build actions for Linux, Windows and MacOS.
 See <https://github.com/cvilsmeier/sqinn/tree/master/.github/workflows>
 for the corresponding workflow files.
->>>>>>> bda92be (Bugfix: handle empty blobs correctly)
-
-
 
 Command line usage
 -------------------------------------------------------------------------------
